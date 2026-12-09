@@ -121,7 +121,7 @@ sheetsRouter.post('/append-mitzvah-rsvp', async function(request, response) {
 sheetsRouter.get('/read', async function(request, response) {
     try {
         // update this with required sheet name
-        const eventNameDate = '52nd Annual Brotherhood Night Wed, Dec 17, 2025';
+        const eventNameDate = '53rd Annual Brotherhood Night Wed, Dec 16, 2026';
 
         const rsvpSheet = await getSecret(KEYS.RSVP_SHEET_ID);
         const doc = new GoogleSpreadsheet(rsvpSheet.sheetId);
@@ -141,7 +141,7 @@ sheetsRouter.get('/read', async function(request, response) {
         let count = 0;
         for(let i = 2; i <= sheet.rowCount; i++) {
             // cell E for meals, I for attendees, or sometimes J if four meal choices
-            let cell = sheet.getCellByA1('E' + i);
+            let cell = sheet.getCellByA1('J' + i);
             count = count + cell.value;
         }
 
