@@ -1144,7 +1144,7 @@
       "cost": "15",
       "choices": ["Prime Rib", "Stuffed Chicken with Chicken Gravy", "Glazed Salmon", "Vegan Stuffed Pepper"]
     },
-    "rsvpLimit": false
+    "rsvpLimit": true
   },
   {
     "date": "2027/01/06 19:30",
