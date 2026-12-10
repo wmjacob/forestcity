@@ -19,8 +19,8 @@ export class FutureEventsComponent implements OnInit {
   rsvpExpDate: string = '';
   rsvpExpTime: string = '';
   attendeeCount: number = 0;
-  rsvpLimitMsg: string = '';
-  rsvpLimitReached: boolean = false;
+  rsvpLimitMsg: string = 'We have reached capacity for this event. Please contact Timothy S. Cline at tcline05@gmail.com to request being added to the waitlist.';
+  rsvpLimitReached: boolean = true;
 
   constructor(private sheetsService: SheetsService) {
     this.readSheetForGuestLimit();
