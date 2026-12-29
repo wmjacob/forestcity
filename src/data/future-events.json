@@ -1150,7 +1150,7 @@
     "date": "2027/01/06 19:30",
     "name": "Stated Meeting",
     "description": "Annual Chili Cookoff",
-    "extraInfo": "Birthday Night (November, December, and January Birthdays)",
+    "extraInfo": "",
     "location": "Forest City Lodge",
     "address": "Lyndhurst Masonic Temple",
     "addressLink": "https://goo.gl/maps/YLCvNWBDL1XQMRyg6",
@@ -1172,7 +1172,7 @@
     "date": "2027/01/20 19:30",
     "name": "Stated Meeting",
     "description": "Entered Apprentice Degree",
-    "extraInfo": "",
+    "extraInfo": "Birthday Night (November, December, and January Birthdays)",
     "location": "Forest City Lodge",
     "address": "Lyndhurst Masonic Temple",
     "addressLink": "https://goo.gl/maps/YLCvNWBDL1XQMRyg6",
@@ -1191,15 +1191,37 @@
     "rsvpLimit": false
   },
   {
+    "date": "2027/01/30 13:00",
+    "name": "Schvitz",
+    "description": "Payment of $75 must be received by 1/24/2027",
+    "extraInfo": "The Schvitz Social Club",
+    "location": "The Schvitz Social Club",
+    "address": "11516 Luke Ave, Cleveland, OH 44120",
+    "addressLink": "https://maps.app.goo.gl/suEkLAjURYdNDaC88",
+    "rsvpOptions": true,
+    "rsvpExpirationDays": "6",
+    "rsvpExpirationTime": "23:59",
+    "spotlight": false,
+    "spotlightImage": "",
+    "altText": "",
+    "tyled": false,
+    "earlyBirdOptions": {
+      "time": "(1:00)",
+      "cost": "75",
+      "choices": []
+    },
+    "rsvpLimit": false
+  },
+  {
     "date": "2027/02/03 19:30",
     "name": "Stated Meeting",
-    "description": "Valentine's Day Dinner",
+    "description": "",
     "extraInfo": "",
     "location": "Forest City Lodge",
     "address": "Lyndhurst Masonic Temple",
     "addressLink": "https://goo.gl/maps/YLCvNWBDL1XQMRyg6",
     "rsvpOptions": true,
-    "rsvpExpirationDays": "3",
+    "rsvpExpirationDays": "2",
     "rsvpExpirationTime": "23:59",
     "spotlight": false,
     "spotlightImage": "",
@@ -1207,7 +1229,7 @@
     "tyled": false,
     "earlyBirdOptions": {
       "time": "(6:30)",
-      "cost": "15",
+      "cost": "10",
       "choices": []
     },
     "rsvpLimit": false
